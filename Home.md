@@ -7,7 +7,7 @@ Welcome to the BangBangCockCock_Server wiki!
 []()
 ## **메인**
 - [/main/banner - 배너(영훈/완료)](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/배너)
-- [/main/like - 좋아요버튼토글(영훈)](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/좋아요버튼토글)
+- [/main/like - 좋아요버튼토글(영훈/완료)](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/좋아요버튼토글)
 - [/main/like/:concertIdx - 좋아요버튼 조회](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/좋아요버튼조회)
 - [/main/filter/:category - 검색or필터링(영훈)](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/필터링)
 - [/main/ - 최근 올라온 콘서트](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/최근올라온콘서트)
