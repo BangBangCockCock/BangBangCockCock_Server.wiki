@@ -6,12 +6,12 @@ Welcome to the BangBangCockCock_Server wiki!
 \
 []()
 ## **홈**
-- [/home/recommend/ - 메인](https://github.com/dudgns3tp/Idus-Server/wiki/추천상품)
-- [/home/banner/ -달력1(좋아요)](https://github.com/dudgns3tp/Idus-Server/wiki/배너)
-- [/home/like/ - 달력2](https://github.com/dudgns3tp/Idus-Server/wiki/좋아요토글)
-- [/home/keyword/ - 좋아요버튼](https://github.com/dudgns3tp/Idus-Server/wiki/키워드)
-- [/home/keyword/ - 상세정보](https://github.com/dudgns3tp/Idus-Server/wiki/키워드)
-- [/home/keyword/ - 검색or필터링](https://github.com/dudgns3tp/Idus-Server/wiki/키워드)
+- [/main/ - 메인](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/메인)
+- [/calendar/:userIdx -달력1(좋아요)](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/달력1(좋아요))
+- [/calendar/ - 달력2](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/달력2)
+- [/main/like/ - 좋아요버튼](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/좋아요버튼)
+- [/main/:concertIdx - 상세정보](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/상세정보)
+- [/main/filter - 검색or필터링](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/필터링)
 \
 []()
 
