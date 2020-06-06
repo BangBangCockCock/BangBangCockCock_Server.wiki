@@ -1,7 +1,7 @@
 Welcome to the BangBangCockCock_Server wiki!
 
 
-# Base URI:
+# Base URI:3.34.151.159:3000
 
 \
 []()
