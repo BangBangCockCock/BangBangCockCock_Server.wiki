@@ -11,7 +11,7 @@ Welcome to the BangBangCockCock_Server wiki!
 - [/main/like/:concertIdx - 좋아요버튼 조회(완료)](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/좋아요버튼조회)
 - [/main/filter/:category - 카테고리(완료)](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/필터링)
 - [/main/ - 최근 올라온 콘서트(완료)](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/최근올라온콘서트)
-- [/main/likeData - 좋아요 많은순](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/좋아요많은순)
+- [/main/mostLike - 좋아요 많은순(완료)](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/좋아요많은순)
 - [/main/todayConcert - 오늘열리는콘서트(ㄱㄷ)](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/오늘열리는콘서트)
 - [/main/:concertIdx - 디테일뷰(완료)](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/디테일뷰)
 
