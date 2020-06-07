@@ -15,10 +15,3 @@ Welcome to the BangBangCockCock_Server wiki!
 - [/main/todayConcert - 오늘열리는콘서트(완료)](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/오늘열리는콘서트)
 - [/main/:concertIdx - 디테일뷰(완료)](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/디테일뷰)
 
-\
-[]()
-## **달력**
-
-- [/calendar/:userIdx -달력1(좋아요)](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/달력1(좋아요))
-- [/calendar/ - 달력2](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/달력2)
-- [/main/:concertIdx - 상세정보](https://github.com/BangBangCockCock/BangBangCockCock_Server/wiki/상세정보)
